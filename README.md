@@ -4,7 +4,7 @@ Beacon is a player for Android TV, Google TV and Fire TV that plays your own IPT
 
 This repository holds only the finished app. Beacon isn't in an app store, so you install it yourself, which is called sideloading. You only do this once: after that, Beacon finds its own updates.
 
-## Screenshots
+## Features
 
 ![The TV guide: channels with their numbers, what's on, and a live preview](screenshots/guide.png)
 
@@ -15,8 +15,6 @@ This repository holds only the finished app. Beacon isn't in an app store, so yo
 | ![A movie's page, with a button to resume it](screenshots/movie.png) | ![Search results for movies, next to the on-screen keyboard](screenshots/search.png) |
 
 The channels, games and movies are made up. Beacon shows what your own provider offers.
-
-## Features
 
 ### Live TV
 
