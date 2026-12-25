@@ -88,7 +88,7 @@ Menu names differ a little between brands.
    github.com/avishjain/beacon-releases/releases/latest
    ```
 
-3. Scroll down to **Assets** and select the file for your device.
+3. Scroll down to **Assets** and select the `.apk` file for your device. Ignore the two **Source code** files: GitHub adds them to every release, and they hold only this page, not the app.
 4. When the download finishes, select **Install**.
 5. Open Beacon from your apps, and add your provider's details.
 
