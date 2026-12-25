@@ -4,6 +4,37 @@ Beacon is a player for Android TV, Google TV and Fire TV that plays your own IPT
 
 This repository holds only the finished app. Beacon isn't in an app store, so you install it yourself, which is called sideloading. You only do this once: after that, Beacon finds its own updates.
 
+## Features
+
+**Live TV**
+
+- **A guide like a cable box:** a fast grid with channel numbers, logos and a live preview
+- **Several channels at once:** watch 2 to 4 side by side, or two on a Fire TV Stick
+- **Pause and rewind live TV**, then jump back to live
+- **Sports:** the games on your own channels, by sport, with the teams you follow first
+- **Backup sources:** when a channel stops, another source for it takes over
+
+**Your channels, your numbers**
+
+- **Works with what you have:** a Stalker portal, an M3U playlist or an Xtream Codes login, or several of them together
+- **Your own lineup:** import a channel list to keep the numbers you know, or build one from your provider's channels
+- **Favorites, groups and recent channels**, and a way to hide the channels you don't want
+
+**Movies and series**
+
+- **Continue watching:** pick up where you stopped, and go straight on to the next episode
+- **One search** for channels, programs, movies and series
+
+**Made for the living room**
+
+- **Set up from your phone:** scan a code instead of typing with the remote
+- **Profiles** for up to five people, each with their own favorites, lineup and history
+- **Three video players:** if one can't play a channel, Beacon can switch to another by itself
+- **Backup and restore**, also to move to a new TV
+- **Updates from inside the app**
+
+What works depends on your provider and your TV. For example, watching several channels at once needs an account that allows several streams.
+
 ## Before you start
 
 **Check that your device can run Beacon.** It needs Android 9 or later, or a Fire TV with Fire OS 7 or later.
