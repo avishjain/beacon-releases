@@ -6,32 +6,44 @@ This repository holds only the finished app. Beacon isn't in an app store, so yo
 
 ## Features
 
-**Live TV**
+### Live TV
 
-- **A guide like a cable box:** a fast grid with channel numbers, logos and a live preview
-- **Several channels at once:** watch 2 to 4 side by side, or two on a Fire TV Stick
-- **Pause and rewind live TV**, then jump back to live
-- **Sports:** the games on your own channels, by sport, with the teams you follow first
-- **Backup sources:** when a channel stops, another source for it takes over
+- **A guide like a cable box:** a fast grid with channel numbers, logos, picture quality and a live preview. Open a program for its details.
+- **Change channels your way:** up and down, by number, or from the channel list. Back returns you to the list you came from.
+- **Several channels at once:** watch 2 to 4 side by side and move the sound between them with the arrows. TVs with 2 GB of memory or less, such as Fire TV Sticks, show two.
+- **Pause and rewind live TV:** go back 10 seconds, skip ahead 30, or jump back to live.
+- **Sports:** see the games on your own channels, by sport: what's on now, later today and in the next days. Follow a team to have its games listed first.
+- **Backup sources:** when a channel stops, another source for it takes over, and Beacon goes back once the first one works again.
+- **Picture-in-picture:** keep watching in a small window while you use other apps, on TVs that have it.
 
-**Your channels, your numbers**
+### Your channels, your numbers
 
-- **Works with what you have:** a Stalker portal, an M3U playlist or an Xtream Codes login, or several of them together
-- **Your own lineup:** import a channel list to keep the numbers you know, or build one from your provider's channels
-- **Favorites, groups and recent channels**, and a way to hide the channels you don't want
+- **Works with what you have:** a Stalker portal, an M3U playlist or an Xtream Codes login. Use several together, and mix their channels in one lineup.
+- **Your own lineup:** import a channel list from your phone, a USB drive or a link to keep the numbers you know. Beacon finds the matching channels, and you check the ones it isn't sure about.
+- **Easy to correct:** add, renumber, rename, reorder and remove channels. If one plays the wrong thing, hold OK on it and choose another source.
+- **Favorites, groups and recent channels:** find what you watch quickly, and hide what you don't.
+- **Your own guide:** add XMLTV guide links if your provider's guide is missing or incomplete, and shift the times if they're off.
 
-**Movies and series**
+### Movies and series
 
-- **Continue watching:** pick up where you stopped, and go straight on to the next episode
-- **One search** for channels, programs, movies and series
+- **Browse by category**, with posters and favorites.
+- **Continue watching:** pick up where you stopped. The next episode starts by itself, unless you cancel it.
+- **One search** for channels, programs, movies and series, by typing or by voice.
 
-**Made for the living room**
+### Picture and sound
 
-- **Set up from your phone:** scan a code instead of typing with the remote
-- **Profiles** for up to five people, each with their own favorites, lineup and history
-- **Three video players:** if one can't play a channel, Beacon can switch to another by itself
-- **Backup and restore**, also to move to a new TV
-- **Updates from inside the app**
+- **Three video players:** ExoPlayer, VLC and MPV. If ExoPlayer can't play a channel, Beacon switches to VLC by itself and remembers it.
+- **Audio language:** pick a track once, and Beacon uses that language on other channels and movies too.
+- **Picture size:** original, zoom, stretch or 4:3, remembered for each channel.
+- **Smoother motion:** Beacon can match the TV's refresh rate to the picture. It's off at first.
+
+### Made for the living room
+
+- **Set up from your phone:** scan a code on the TV and type there instead of with the remote.
+- **Profiles for up to five people:** each has their own favorites, lineup, history and audio language.
+- **On your TV's home screen:** open a recent channel, or carry on with a movie, without opening Beacon first.
+- **Backup and restore:** Beacon makes a backup every day. Take one along on a USB drive or your phone to set up a new TV.
+- **Updates from inside the app:** Beacon tells you when there's a new version.
 
 What works depends on your provider and your TV. For example, watching several channels at once needs an account that allows several streams.
 
